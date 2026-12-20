@@ -40,7 +40,12 @@ install.packages(
   type = "source"
 )
 ```
+# Install ODATR from GitHub
 
+``` r
+install.packages("remotes")
+remotes::install_github("drkmanoj/ODATR")
+```
 ### Load the package
 
 ``` r

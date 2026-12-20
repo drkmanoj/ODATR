@@ -1,6 +1,8 @@
 Package: ODATR
 Title: Outlier Detection and Analysis Toolkit
 Version: 0.1.0
+URL: https://github.com/drkmanoj/ODATR
+BugReports: https://github.com/drkmanoj/ODATR/issues
 Authors@R: person("K.", "Manoj", role = c("aut", "cre"), email = "manojstatms@gmail.com")
 Description: A modular toolkit for univariate and multivariate outlier detection, robust statistical analysis, PCA-based detection, simulation, and performance evaluation.
 License: MIT + file LICENSE

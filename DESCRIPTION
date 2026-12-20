@@ -8,10 +8,10 @@ Encoding: UTF-8
 Depends: R (>= 4.1.0)
 Imports:
     outliers,
-    readxl,
     robustbase
 Suggests:
     MASS,
+    readxl,
     roxygen2,
     testthat (>= 3.0.0)
 Config/testthat/edition: 3

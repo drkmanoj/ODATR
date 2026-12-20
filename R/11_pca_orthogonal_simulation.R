@@ -103,6 +103,13 @@ odat_simulate_pca_od_once <- function(
     alpha = 0.05,
     scale_data = TRUE
 ) {
+  if (!requireNamespace("MASS", quietly = TRUE)) {
+    stop(
+      "Package 'MASS' is required for this simulation. ",
+      "Please install it using install.packages('MASS').",
+      call. = FALSE
+    )
+  }
   
   # Validate simulation parameters
   if (n_reference <= p || n_calibration < 20 || n_test <= p) {

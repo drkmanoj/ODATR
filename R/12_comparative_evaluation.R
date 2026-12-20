@@ -91,6 +91,13 @@ odat_compare_multivariate_methods <- function(
     variance_threshold = 0.80,
     seed = 6001
 ) {
+  if (!requireNamespace("MASS", quietly = TRUE)) {
+    stop(
+      "Package 'MASS' is required for this simulation. ",
+      "Please install it using install.packages('MASS').",
+      call. = FALSE
+    )
+  }
   
   set.seed(seed)
   

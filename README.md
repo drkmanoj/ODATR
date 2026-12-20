@@ -1,8 +1,14 @@
 # ODATR: Outlier Detection and Analysis Toolkit for R
+
 <p align="center">
   <img src="man/figures/ODATR_logo.png" width="450" alt="ODATR Package Logo">
 </p>
-[![R-CMD-check](https://github.com/drkmanoj/ODATR/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/drkmanoj/ODATR/actions/workflows/R-CMD-check.yaml)
+
+<p align="center">
+  <a href="https://github.com/drkmanoj/ODATR/actions/workflows/R-CMD-check.yaml">
+    <img src="https://github.com/drkmanoj/ODATR/actions/workflows/R-CMD-check.yaml/badge.svg" alt="R-CMD-check">
+  </a>
+</p>
 
 **Version:** 0.1.0
 

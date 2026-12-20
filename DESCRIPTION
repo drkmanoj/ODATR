@@ -1,0 +1,19 @@
+Package: ODATR
+Title: Outlier Detection and Analysis Toolkit
+Version: 0.1.0
+Authors@R: person("K.", "Manoj", role = c("aut", "cre"), email = "manojstatms@gmail.com")
+Description: A modular toolkit for univariate and multivariate outlier detection, robust statistical analysis, PCA-based detection, simulation, and performance evaluation.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.1.0)
+Imports:
+    outliers,
+    readxl,
+    robustbase
+Suggests:
+    MASS,
+    roxygen2,
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3

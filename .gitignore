@@ -1,0 +1,29 @@
+# R session files
+.RData
+.Rhistory
+.Rproj.user/
+
+# R package build and check files
+*.tar.gz
+*.Rcheck/
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+Rplot.png
+
+# Research analysis outputs - keep locally, not in Git
+Combined_Direction_Final_Analysis.rds
+covariance_direction_*.csv
+ODATR_Robustness_Results/
+
+# Operating system files
+.DS_Store
+Thumbs.dbdocumentation/
+
+# Internal research documentation
+documentation/
+
+# Internal simulation results
+inst/extdata/research_results/

@@ -1,0 +1,13 @@
+^.*\.Rproj$
+^\.Rproj\.user$
+^\.RData$
+^\.Rhistory$
+^.*\.Rcheck$
+^.*\.tar\.gz$
+^Rplot\.png$
+^Combined_Direction_Final_Analysis\.rds$
+^covariance_direction_.*\.csv$
+^ODATR_Robustness_Results$
+^documentation$
+^documentation$
+^inst/extdata/research_results$

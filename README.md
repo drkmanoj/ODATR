@@ -40,7 +40,7 @@ install.packages(
   type = "source"
 )
 ```
-# Install ODATR from GitHub
+### Install ODATR from GitHub
 
 ``` r
 install.packages("remotes")

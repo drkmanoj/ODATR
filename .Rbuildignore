@@ -9,5 +9,5 @@
 ^covariance_direction_.*\.csv$
 ^ODATR_Robustness_Results$
 ^documentation$
-^documentation$
 ^inst/extdata/research_results$
+^\.github$

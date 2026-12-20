@@ -20,6 +20,13 @@
 #' @param sheet Excel sheet number or name. Defaults to 1.
 #' @return A data frame containing the imported dataset.
 #' @export
+#' @examples
+#' tmp <- tempfile(fileext = ".csv")
+#' write.csv(data.frame(x = 1:5, y = 6:10),
+#'           tmp, row.names = FALSE)
+#' imported_data <- odat_import(tmp)
+#' head(imported_data)
+#' unlink(tmp)
 odat_import <- function(file_path, sheet = 1) {
   
   if (!file.exists(file_path)) {
@@ -412,9 +419,7 @@ odat_profile <- function(data, variables = NULL) {
 #' result <- odat_validate_advanced(data)
 #' result$dataset_report
 #' result$variable_report
-#'
 #' @export
-
 odat_validate_advanced <- function(
     data,
     id_unique_threshold = 0.90,
@@ -608,7 +613,6 @@ odat_validate_advanced <- function(
   
   return(result)
 }
-
 
 # ============================================================
 # END OF ADVANCED VALIDATION MODULE

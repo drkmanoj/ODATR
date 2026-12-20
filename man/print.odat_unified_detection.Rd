@@ -18,3 +18,9 @@ Invisibly returns the original detection result object.
 Displays a formatted summary of an ODAT-R unified
 outlier-detection result.
 }
+\examples{
+data <- c(10, 12, 11, 13, 12, 14, 11, 100)
+result <- odat_detect(data, method = "IQR")
+print(result)
+
+}

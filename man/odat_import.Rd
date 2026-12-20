@@ -17,3 +17,11 @@ A data frame containing the imported dataset.
 \description{
 Imports a dataset from a CSV or Excel file.
 }
+\examples{
+tmp <- tempfile(fileext = ".csv")
+write.csv(data.frame(x = 1:5, y = 6:10),
+          tmp, row.names = FALSE)
+imported_data <- odat_import(tmp)
+head(imported_data)
+unlink(tmp)
+}

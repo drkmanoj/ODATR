@@ -196,7 +196,12 @@ odat_detect <- function(data,
 #' @param ... Additional arguments passed to the print method.
 #'
 #' @return Invisibly returns the original detection result object.
-#'
+#' 
+#' @examples
+#' data <- c(10, 12, 11, 13, 12, 14, 11, 100)
+#' result <- odat_detect(data, method = "IQR")
+#' print(result)
+#' 
 #' @export
 print.odat_unified_detection <- function(x, ...) {
   

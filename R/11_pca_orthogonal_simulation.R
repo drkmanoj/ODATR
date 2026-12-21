@@ -394,9 +394,27 @@ odat_run_pca_od_simulation <- function(
   
   # Combine successful replications
   successful_results <- Filter(Negate(is.null), results)
-  
   if (length(successful_results) == 0) {
-    stop("All simulation replications failed.")
+    
+    failed_results <- Filter(Negate(is.null), failures)
+    
+    failure_table <- do.call(rbind, failed_results)
+    
+    error_details <- paste(
+      paste0(
+        "Replication ",
+        failure_table$Replication,
+        ": ",
+        failure_table$Error
+      ),
+      collapse = "\n"
+    )
+    
+    stop(
+      "All simulation replications failed.\n",
+      error_details,
+      call. = FALSE
+    )
   }
   
   replication_results <- do.call(

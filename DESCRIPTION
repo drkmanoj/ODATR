@@ -1,6 +1,6 @@
 Package: ODATR
 Title: Outlier Detection and Analysis Toolkit
-Version: 0.1.0
+Version: 0.1.1
 URL: https://github.com/drkmanoj/ODATR
 BugReports: https://github.com/drkmanoj/ODATR/issues
 Authors@R: person("K.", "Manoj", role = c("aut", "cre"), email = "manojstatms@gmail.com")

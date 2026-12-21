@@ -14,10 +14,10 @@ License: MIT + file LICENSE
 Encoding: UTF-8
 Depends: R (>= 4.1.0)
 Imports:
+    MASS,
     outliers,
     robustbase
 Suggests:
-    MASS,
     readxl,
     roxygen2,
     testthat (>= 3.0.0)
